@@ -52,6 +52,14 @@
     </tr>
     <tr>
       <td>
+        <a href="https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra"><strong>Enveda CASMI 2026 - Molecule ID From Mass Spectra</strong></a>
+        <br />
+        <sub>Kaggle · Enveda · Featured Code Competition</sub>
+      </td>
+      <td align="center"><strong>🥈 298th / 7,275</strong> <sub>(4.1%)</sub></td>
+    </tr>
+    <tr>
+      <td>
         <a href="https://dacon.io/competitions/official/236767/overview/description"><strong>Aimers 9기 : 투구 제구 성공 확률 예측 AI 오프라인 해커톤</strong></a>
         <br />
         <sub>Phase 3 · Offline Hackathon</sub>
