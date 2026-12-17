@@ -67,7 +67,7 @@
       <td align="center">
         <strong>Finalist · 18th / 33</strong>
         <br />
-        <strong>Online 29th / 1,087</strong> <sub>(2.7%)</sub>
+        <strong>Online 29th / 1,087</strong>
       </td>
     </tr>
     <tr>
