@@ -60,12 +60,12 @@
     </tr>
     <tr>
       <td>
-        <strong>LG Aimers 9기 : 투구 제구 성공 확률 예측 AI 해커톤</strong>
+        <strong>LG Aimers 9th : Pitch Command Success Probability Prediction AI Hackathon</strong>
         <br />
         <sub>DACON · <a href="https://dacon.io/competitions/official/236743/overview/description">Phase 2 · Online Qualifier</a> → <a href="https://dacon.io/competitions/official/236767/overview/description">Phase 3 · Offline Hackathon</a></sub>
       </td>
       <td align="center">
-        <strong>Finalist · 18th / 33</strong>
+        Finalist · 18th / 33
         <br />
         <sub>Online 29th / 1,087 (2.7%)</sub>
       </td>
