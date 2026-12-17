@@ -60,19 +60,15 @@
     </tr>
     <tr>
       <td>
-        <a href="https://dacon.io/competitions/official/236767/overview/description"><strong>Aimers 9기 : 투구 제구 성공 확률 예측 AI 오프라인 해커톤</strong></a>
+        <strong>LG Aimers 9기 : 투구 제구 성공 확률 예측 AI 해커톤</strong>
         <br />
-        <sub>Phase 3 · Offline Hackathon</sub>
+        <sub>DACON · <a href="https://dacon.io/competitions/official/236743/overview/description">Phase 2 · Online Qualifier</a> → <a href="https://dacon.io/competitions/official/236767/overview/description">Phase 3 · Offline Hackathon</a></sub>
       </td>
-      <td align="center"><strong>18th / 33</strong></td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://dacon.io/competitions/official/236743/overview/description"><strong>Aimers 9기 : 투구 제구 성공 확률 예측 AI 온라인 해커톤</strong></a>
+      <td align="center">
+        <strong>Finalist · 18th / 33</strong>
         <br />
-        <sub>Phase 2 · Online Qualifier</sub>
+        <sub>Online 29th / 1,087 (2.7%)</sub>
       </td>
-      <td align="center"><strong>29th / 1,087</strong> <sub>(2.7%)</sub></td>
     </tr>
     <tr>
       <td>
