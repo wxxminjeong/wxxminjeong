@@ -27,12 +27,12 @@
   </thead>
   <tbody>
     <tr>
-      <td width="500">
+      <td width="640">
         <a href="https://aifactory.space/ko/competitions/9305"><strong>2026 National Park Satellite Monitoring AI Challenge</strong></a>
         <br />
         <sub>Track 2 · Landslide Detection and Risk Assessment</sub>
       </td>
-      <td align="center" width="270"><strong>🥈 2nd / 81</strong> <sub>(2.5%)</sub></td>
+      <td align="center" width="190"><strong>🥈 2nd / 81</strong> <sub>(2.5%)</sub></td>
     </tr>
     <tr>
       <td>
