@@ -65,9 +65,9 @@
         <sub>DACON · <a href="https://dacon.io/competitions/official/236743/overview/description">Phase 2 · Online Qualifier</a> → <a href="https://dacon.io/competitions/official/236767/overview/description">Phase 3 · Offline Hackathon</a></sub>
       </td>
       <td align="center">
-        Finalist · 18th / 33
+        <strong>Finalist · 18th / 33</strong>
         <br />
-        Online 29th / 1,087 <sub>(2.7%)</sub>
+        <strong>Online 29th / 1,087</strong> <sub>(2.7%)</sub>
       </td>
     </tr>
     <tr>
